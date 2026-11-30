@@ -959,6 +959,8 @@ const sessions = [
     mode: "力量训练 · 背部",
     sleep: "良好",
     warmup: "筋膜松解 · 肩袖热身",
+    extraSession: "拉伸课 · 上肢拉伸1小时（具体时段未记录）",
+    stretchSession: "拉伸课 · 上肢拉伸1小时（具体时段未记录）",
     calories: null,
     actions: [
       { name: "Panatta下拉", sets: "4组 12次；重量依次为70kg、70kg、70kg、40kg · 间歇90秒" },
