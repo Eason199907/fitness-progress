@@ -379,6 +379,7 @@ test("initial page shows latest workout with arrows, direct month selection and 
   assert.match(text, /18:00–19:00/);
   assert.match(text, /背部力量/);
   assert.match(text, /4组 12次×15kg/);
+  assert.match(text, /上肢拉伸1小时/);
   assert.match(text, /累计完成38次训练/);
   assert.doesNotMatch(html, /cardio-dot/);
   assert.match(html, /aria-label="上个月"/);
