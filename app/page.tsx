@@ -947,6 +947,30 @@ const sessions = [
     strengthCalories: null,
     cardioCalories: null,
   },
+  {
+    date: "11.30",
+    part: "背",
+    groups: "背部力量",
+    intensity: 70,
+    note: "背部训练",
+    tone: "blue",
+    time: "18:00–19:00",
+    cardioTime: null,
+    mode: "力量训练 · 背部",
+    sleep: "良好",
+    warmup: "筋膜松解 · 肩袖热身",
+    calories: null,
+    actions: [
+      { name: "Panatta下拉", sets: "4组 12次；重量依次为70kg、70kg、70kg、40kg · 间歇90秒" },
+      { name: "高位下拉", sets: "4组 12次×35kg · 间歇90秒" },
+      { name: "Panatta划船", sets: "4组 12次×20kg · 间歇90秒" },
+      { name: "坐姿分把划船", sets: "4组 12次；重量依次为13kg、9.5kg、9.5kg、9.5kg · 间歇90秒" },
+      { name: "直臂下压", sets: "4组 12次×15kg · 间歇90秒" },
+    ],
+    cardio: null,
+    strengthCalories: null,
+    cardioCalories: null,
+  },
 ];
 
 const trainingYear = 2026;
