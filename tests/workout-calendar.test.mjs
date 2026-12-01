@@ -18,19 +18,21 @@ vm.runInNewContext(compiled + `
 const data = context.workouts;
 
 test("keeps August records and separates September from August", () => {
-  assert.equal(data.sessions.length, 38);
-  assert.equal(new Set(data.sessions.map((s) => s.date)).size, 38);
+  assert.equal(data.sessions.length, 39);
+  assert.equal(new Set(data.sessions.map((s) => s.date)).size, 39);
   assert.equal(data.sessionsForMonth(8).length, 11);
   assert.equal(data.sessionsForMonth(9).length, 9);
   assert.equal(data.sessionsForMonth(10).length, 8);
   assert.equal(data.sessionsForMonth(11).length, 10);
+  assert.equal(data.sessionsForMonth(12).length, 1);
   assert.equal(data.findSession(8, 1), undefined);
   assert.equal(data.findSession(9, 1).date, "09.01");
-  assert.equal(data.latestMonth, 11);
+  assert.equal(data.latestMonth, 12);
   assert.equal(data.latestDayForMonth(8), 28);
   assert.equal(data.latestDayForMonth(9), 30);
   assert.equal(data.latestDayForMonth(10), 30);
   assert.equal(data.latestDayForMonth(11), 30);
+  assert.equal(data.latestDayForMonth(12), 1);
 });
 
 test("Sunday-first calendars put September 1 on Tuesday and keep month lengths", () => {
@@ -375,23 +377,24 @@ test("month navigation handles year boundaries, leap years and empty months with
 test("initial page shows latest workout with arrows, direct month selection and return to current month", () => {
   const html = renderToStaticMarkup(createElement(context.exports.default));
   const text = html.replace(/<[^>]*>/g, "");
-  assert.match(text, /11月训练月历/);
-  assert.match(text, /18:00–19:00/);
-  assert.match(text, /背部力量/);
-  assert.match(text, /4组 12次×15kg/);
-  assert.match(text, /上肢拉伸1小时/);
-  assert.match(text, /累计完成38次训练/);
+  assert.match(text, /12月训练月历/);
+  assert.match(text, /14:00–15:00/);
+  assert.match(text, /胸部＋肩部力量/);
+  assert.match(text, /3组 12次×45kg/);
+  assert.match(text, /全身拉伸1小时/);
+  assert.match(text, /爬楼机 · 30分钟 · 强度6 · 心率150/);
+  assert.match(text, /累计完成39次训练/);
   assert.doesNotMatch(html, /cardio-dot/);
   assert.match(html, /aria-label="上个月"/);
   assert.match(html, /aria-label="下个月"/);
-  assert.match(html, /class="month-title"[^>]*aria-label="2026年11月，选择年月"/);
+  assert.match(html, /class="month-title"[^>]*aria-label="2026年12月，选择年月"/);
   assert.match(html, /aria-label="选择年份"/);
   assert.match(html, /value="2026" selected=""/);
   for (let month = 1; month <= 12; month++) {
-    assert.ok(html.includes(`aria-label="2026年${month}月" aria-pressed="${month === 11}"`));
+    assert.ok(html.includes(`aria-label="2026年${month}月" aria-pressed="${month === 12}"`));
   }
   assert.match(text, /回到本月/);
-  assert.match(html, /aria-label="2026年11月30日背部训练，查看训练细节"/);
+  assert.match(html, /aria-label="2026年12月1日胸＋肩部训练，查看训练细节"/);
   assert.doesNotMatch(html, /aria-label="2026年11月32日/);
 });
 
