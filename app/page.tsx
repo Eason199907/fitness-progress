@@ -1063,6 +1063,131 @@ const sessions = [
     strengthCalories: null,
     cardioCalories: null,
   },
+{
+  "feeling": "比较累",
+  "sleep": "良好",
+  "cardio": null,
+  "cardioTime": null,
+  "calories": null,
+  "strengthCalories": null,
+  "cardioCalories": null,
+  "date": "12.15",
+  "part": "腿",
+  "groups": "下肢＋核心",
+  "mode": "力量训练 · 下肢＋核心",
+  "note": "24常规课 · 比较累",
+  "intensity": 80,
+  "time": "09:00–10:00",
+  "tone": "lime",
+  "assessment": "肌肉酸痛：腰酸",
+  "warmup": "爬坡 · 筋膜松解 · 脊柱灵活 · 核心激活 · 动态伸展",
+  "actions": [
+    {
+      "name": "杠铃深蹲",
+      "sets": "41.8kg×12次；61.8kg×10次；81.8kg×8次；61.8kg×10次 · 间歇2分钟"
+    },
+    {
+      "name": "保加利亚箭步",
+      "sets": "3组 12次×15kg · 间歇90秒"
+    },
+    {
+      "name": "单腿硬拉",
+      "sets": "3组 12次×10kg · 间歇90秒"
+    },
+    {
+      "name": "杠铃臀推",
+      "sets": "4组 12次×41.8kg · 间歇90秒"
+    },
+    {
+      "name": "静蹲",
+      "sets": "70 / 70 / 76秒 · 间歇90秒"
+    },
+    {
+      "name": "哥本哈克支撑",
+      "sets": "30 / 20 / 20秒 · 间歇60秒"
+    },
+    {
+      "name": "波浪式山羊挺身",
+      "sets": "3组 10次×自重 · 间歇60秒"
+    },
+    {
+      "name": "平板支撑",
+      "sets": "1组 2分钟"
+    }
+  ]
+},
+{
+  "feeling": "比较累",
+  "sleep": "良好",
+  "cardio": null,
+  "cardioTime": null,
+  "calories": null,
+  "strengthCalories": null,
+  "cardioCalories": null,
+  "date": "12.17",
+  "part": "上肢",
+  "groups": "上肢＋核心",
+  "mode": "力量训练 · 上肢＋核心",
+  "note": "CX常规 · 比较累",
+  "intensity": 90,
+  "time": "14:00–15:00",
+  "tone": "split-chest-back",
+  "warmup": "筋膜松解 · 脊柱灵活 · 核心激活 · 肩袖热身",
+  "actions": [
+    {
+      "name": "斜面引体",
+      "sets": "4组 12次"
+    },
+    {
+      "name": "俯卧撑",
+      "sets": "4组 12次 · 与斜面引体组成超级组"
+    },
+    {
+      "name": "弹力带助力引体",
+      "sets": "4组 12次"
+    },
+    {
+      "name": "史密斯站姿推肩",
+      "sets": "4组 12次×10kg · 与弹力带助力引体组成超级组"
+    },
+    {
+      "name": "Panatta坐姿划船",
+      "sets": "4组 12次×25kg"
+    },
+    {
+      "name": "Max上斜卧推",
+      "sets": "4组 12次×25kg · 与Panatta坐姿划船组成超级组"
+    },
+    {
+      "name": "宽距高位下拉",
+      "sets": "4组 12次×33kg"
+    },
+    {
+      "name": "助力双杠臂屈伸",
+      "sets": "4组 12次×助力50kg · 与宽距高位下拉组成超级组"
+    },
+    {
+      "name": "坐姿分把划船",
+      "sets": "4组 12次×9.5kg"
+    },
+    {
+      "name": "纽泰克坐姿推胸",
+      "sets": "4组 12次×37.5kg · 与坐姿分把划船组成超级组"
+    },
+    {
+      "name": "Panatta侧飞鸟",
+      "sets": "4组 15次×20kg"
+    },
+    {
+      "name": "Panatta下斜夹胸",
+      "sets": "4组 15次×35kg · 与Panatta侧飞鸟组成超级组"
+    },
+    {
+      "name": "仰卧蹬车",
+      "sets": "4组 15次"
+    }
+  ]
+},
 ];
 
 const trainingYear = 2026;
