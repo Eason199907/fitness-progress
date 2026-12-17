@@ -18,13 +18,13 @@ vm.runInNewContext(compiled + `
 const data = context.workouts;
 
 test("keeps August records and separates September from August", () => {
-  assert.equal(data.sessions.length, 41);
-  assert.equal(new Set(data.sessions.map((s) => s.date)).size, 41);
+  assert.equal(data.sessions.length, 43);
+  assert.equal(new Set(data.sessions.map((s) => s.date)).size, 43);
   assert.equal(data.sessionsForMonth(8).length, 11);
   assert.equal(data.sessionsForMonth(9).length, 9);
   assert.equal(data.sessionsForMonth(10).length, 8);
   assert.equal(data.sessionsForMonth(11).length, 10);
-  assert.equal(data.sessionsForMonth(12).length, 3);
+  assert.equal(data.sessionsForMonth(12).length, 5);
   assert.equal(data.findSession(8, 1), undefined);
   assert.equal(data.findSession(9, 1).date, "09.01");
   assert.equal(data.latestMonth, 12);
@@ -32,7 +32,7 @@ test("keeps August records and separates September from August", () => {
   assert.equal(data.latestDayForMonth(9), 30);
   assert.equal(data.latestDayForMonth(10), 30);
   assert.equal(data.latestDayForMonth(11), 30);
-  assert.equal(data.latestDayForMonth(12), 7);
+  assert.equal(data.latestDayForMonth(12), 17);
 });
 
 test("Sunday-first calendars put September 1 on Tuesday and keep month lengths", () => {
@@ -379,10 +379,10 @@ test("initial page shows latest workout with arrows, direct month selection and 
   const text = html.replace(/<[^>]*>/g, "");
   assert.match(text, /12月训练月历/);
   assert.match(text, /14:00–15:00/);
-  assert.match(text, /胸部＋背部＋核心/);
-  assert.match(text, /助力依次为59.38、53.13、50、50kg/);
-  assert.match(text, /拉伸课30分钟 · 自主拉伸40分钟/);
-  assert.match(text, /累计完成41次训练/);
+  assert.match(text, /上肢＋核心/);
+  assert.match(text, /助力50kg/);
+  assert.match(text, /仰卧蹬车/);
+  assert.match(text, /累计完成43次训练/);
   assert.doesNotMatch(html, /cardio-dot/);
   assert.match(html, /aria-label="上个月"/);
   assert.match(html, /aria-label="下个月"/);
